@@ -1,0 +1,22 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## NuGet
+*.nupkg
+packages/
+project.lock.json
+
+## Secrets / local config
+appsettings.json
+appsettings.Development.json
+appsettings.*.json
